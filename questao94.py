@@ -1,0 +1,1 @@
+def q_94():    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}

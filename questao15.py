@@ -1,0 +1,1 @@
+def q_15():    {texto}    {texto}    {texto}

@@ -1,0 +1,1 @@
+def q_50():    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}

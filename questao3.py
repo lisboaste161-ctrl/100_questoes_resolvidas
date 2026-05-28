@@ -1,0 +1,1 @@
+def q_3():    {texto}    {texto}    {texto}

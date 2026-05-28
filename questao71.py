@@ -1,0 +1,1 @@
+def q_71():    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}

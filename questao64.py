@@ -1,0 +1,1 @@
+def q_64():    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}

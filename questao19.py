@@ -1,0 +1,1 @@
+def q_19():    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}

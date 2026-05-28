@@ -1,0 +1,1 @@
+def q_46():    {texto}    {texto}    {texto}    {texto}

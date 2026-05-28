@@ -1,0 +1,1 @@
+def q_38():    {texto}    {texto}    {texto}

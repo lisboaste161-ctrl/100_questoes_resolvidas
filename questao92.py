@@ -1,0 +1,1 @@
+def q_92():    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}    {texto}
